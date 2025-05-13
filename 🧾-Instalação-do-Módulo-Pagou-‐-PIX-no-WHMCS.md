@@ -9,7 +9,7 @@ Quando você baixar e extrair o módulo, verá os seguintes arquivos e pastas:<b
 PAGOU_PIX/<br>
 ├── includes/hooks/pagou_pix.php       **← Hook de integração**<br>
 ├── modules/gateways/pagou_pix/         **← Pasta do gateway**<br>
-│   └── (arquivos internos do gateway)<br>
+    └── (arquivos internos do gateway)<br>
 ├── modules/gateways/pagou_pix.php      **← Arquivo principal**<br>
 ├── pagou_pix.php                       **← Página pública (exibe QR Code)**<br>
 └── README.md<br>
@@ -20,7 +20,7 @@ PAGOU_PIX/<br>
 2. Clique no botão verde **“Code”** e depois em **“Download ZIP”**<br>
 3. Extraia o ZIP no seu computador (botão direito > “Extrair aqui” ou “Extrair para...”)<br>
 <br>
-**🌐 PASSO 2 — Enviar os arquivos para o servidor**<br>
-Você vai precisar usar um programa de FTP como o **FileZilla**.<br>
+**🌐 PASSO 2 — Enviar os arquivos para o servidor** <br>
+Você vai precisar usar um programa de FTP como o **FileZilla**. <br>
 1. **Abra o FileZilla** e conecte-se ao seu servidor com os dados de FTP (host, usuário e senha)<br>
 2. Agora envie os arquivos para os seguintes locais:<br>
