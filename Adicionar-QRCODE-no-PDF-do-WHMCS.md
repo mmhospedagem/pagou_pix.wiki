@@ -1,6 +1,5 @@
-- Para adicionar o QRCode no invoicepdf.tpl adicione o código abaixo onde voce deseja exibir o QRCode
+Para adicionar o QRCode no invoicepdf.tpl adicione o código abaixo onde voce deseja exibir o QRCode
 - Na linha 2 do arquivo invoicepdf.tpl adicione
-
 ```
 use Carbon\Carbon;
 use WHMCS\Database\Capsule;
@@ -8,7 +7,6 @@ use WHMCS\Config\Setting;
 ```
 
 - No final do arquivo invoicepdf.tpl adicione
-
 ```
 $ExistePix = Capsule::table('pagou_pix_cobrancas')->where(['invoice' => $invoicenum])->orderBy("id", "desc")->limit(1)->first();
 
