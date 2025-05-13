@@ -6,7 +6,7 @@ Esse módulo permite que seus clientes paguem suas faturas no WHMCS via PIX, usa
 **📦 O que vem no módulo**
 Quando você baixar e extrair o módulo, verá os seguintes arquivos e pastas:
 
-PAGOU_PIX/
+PAGOU_PIX/<br>
 ├── includes/hooks/pagou_pix.php       **← Hook de integração**
 ├── modules/gateways/pagou_pix/         **← Pasta do gateway**
 │   └── (arquivos internos do gateway)
