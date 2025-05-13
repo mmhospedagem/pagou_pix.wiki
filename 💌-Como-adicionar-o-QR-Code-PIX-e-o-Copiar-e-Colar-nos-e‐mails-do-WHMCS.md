@@ -1,6 +1,3 @@
-
-# 💌 Como adicionar o QR Code PIX e o Copiar e Colar nos e-mails do WHMCS
-
 Esse tutorial mostra como exibir automaticamente o **QRCode do PIX** e o **código copiar e colar** nos e-mails enviados ao cliente — como nos lembretes de fatura, avisos de atraso, etc.
 
 > ⚠️ Requer que o módulo Pagou - PIX esteja corretamente instalado com o hook `EmailTplMergeFields`.
