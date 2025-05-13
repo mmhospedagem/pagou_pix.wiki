@@ -30,4 +30,8 @@ Você vai precisar usar um programa de FTP como o **FileZilla**.<br>
       <th scope="col">Arquivo ou Pasta</th>
       <th scope="col">Enviar para esta pasta no servidor WHMCS</th>
     </tr>
+<tr>
+<td>**pagou_pix.php** (arquivo solto)</td>
+<td>**/public_html/** ou raiz do WHMCS</td>
+</tr>
 </table>
