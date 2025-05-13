@@ -20,7 +20,14 @@ PAGOU_PIX/<br>
 2. Clique no botão verde **“Code”** e depois em **“Download ZIP”**<br>
 3. Extraia o ZIP no seu computador (botão direito > “Extrair aqui” ou “Extrair para...”)<br>
 <br>
-**🌐 PASSO 2 — Enviar os arquivos para o servidor** <br>
-Você vai precisar usar um programa de FTP como o **FileZilla**. <br>
+**🌐 PASSO 2 — Enviar os arquivos para o servidor**<br>
+Você vai precisar usar um programa de FTP como o **FileZilla**.<br>
 1. **Abra o FileZilla** e conecte-se ao seu servidor com os dados de FTP (host, usuário e senha)<br>
 2. Agora envie os arquivos para os seguintes locais:<br>
+
+<table>
+<tr>
+      <th scope="col">Arquivo ou Pasta</th>
+      <th scope="col">Enviar para esta pasta no servidor WHMCS</th>
+    </tr>
+</table>
