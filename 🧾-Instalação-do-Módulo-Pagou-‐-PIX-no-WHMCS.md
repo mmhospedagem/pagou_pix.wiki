@@ -5,15 +5,15 @@ Esse módulo permite que seus clientes paguem suas faturas no WHMCS via PIX, usa
 
 **📦 O que vem no módulo**
 Quando você baixar e extrair o módulo, verá os seguintes arquivos e pastas:
-`
+
 PAGOU_PIX/
-├── includes/hooks/pagou_pix.php        ← Hook de integração
-├── modules/gateways/pagou_pix/         ← Pasta do gateway
+├── includes/hooks/pagou_pix.php       **← Hook de integração**
+├── modules/gateways/pagou_pix/         **← Pasta do gateway**
 │   └── (arquivos internos do gateway)
-├── modules/gateways/pagou_pix.php      ← Arquivo principal
-├── pagou_pix.php                       ← Página pública (exibe QR Code)
+├── modules/gateways/pagou_pix.php      **← Arquivo principal**
+├── pagou_pix.php                       **← Página pública (exibe QR Code)**
 └── README.md
-`
+
 **📥 PASSO 1 — Baixar o módulo**
 1. Acesse o repositório do GitHub:
 👉 [https://github.com/mmhospedagem/pagou_pix](https://github.com/mmhospedagem/pagou_pix)
