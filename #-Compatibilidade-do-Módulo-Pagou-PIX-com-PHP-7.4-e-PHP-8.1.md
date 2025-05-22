@@ -10,7 +10,7 @@ Este guia tem como objetivo mostrar como tornar o módulo **Pagou PIX** compatí
 ## 📁 Caminho do Módulo<br>
 <br>
 O módulo fica localizado em:<br>
-`modules/gateways/pagou_pix`
+```modules/gateways/pagou_pix```
 <br>
 
 ## 🛠️ Passo a Passo<br>
