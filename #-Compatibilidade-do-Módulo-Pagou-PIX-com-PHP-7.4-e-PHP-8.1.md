@@ -2,7 +2,7 @@ Este guia tem como objetivo mostrar como tornar o módulo **Pagou PIX** compatí
 <br>
 ## ✅ Requisitos<br>
 <br>
-- Acesso ao **terminal do cPanel** ou SSH<br>
+- Acesso ao **terminal do cPanel, Plesk** ou SSH<br>
 - WHMCS instalado<br>
 - PHP 7.4 ou 8.1 disponível no servidor<br>
 - Composer instalado no ambiente<br>
