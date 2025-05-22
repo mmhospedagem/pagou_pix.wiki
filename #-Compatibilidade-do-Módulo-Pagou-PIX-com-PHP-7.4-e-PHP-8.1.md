@@ -7,8 +7,7 @@ Este guia tem como objetivo mostrar como tornar o módulo **Pagou PIX** compatí
 - Composer instalado no ambiente<br>
 <br>
 ## 📁 Caminho do Módulo<br>
-O módulo fica localizado em:<br>
-**modules/gateways/pagou_pix**
+O módulo fica localizado em: **modules/gateways/pagou_pix**
 <br>
 
 ## 🛠️ Passo a Passo<br>
