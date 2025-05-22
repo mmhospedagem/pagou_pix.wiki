@@ -12,19 +12,19 @@ O módulo fica localizado em:<br>
 <br>
 
 ## 🛠️ Passo a Passo<br>
-1. Acesse o diretório do módulo<br>
+1) Acesse o diretório do módulo<br>
 <br>
 Entre no terminal do seu cPanel ou conecte-se via SSH e vá até o diretório do módulo:<br>
 <br>
 `bash
 cd public_html/modules/gateways/pagou_pix`
 <br>
-2. Remova os arquivos que causam incompatibilidade<br>
+2) Remova os arquivos que causam incompatibilidade<br>
 Delete os arquivos da pasta vendor/ e o composer.lock, que podem conter dependências travadas em versões incompatíveis:<br>
 **rm -rf vendor**<br>
 **rm -f composer.lock**<br>
 <br>
-3. Atualize as dependências com o Composer<br>
+3) Atualize as dependências com o Composer<br>
 Execute o comando abaixo para reinstalar as dependências compatíveis com a versão atual do PHP:<br>
 <br>
 **composer update**<br>
